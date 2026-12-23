@@ -3,10 +3,7 @@
 [![Author](https://img.shields.io/badge/Author-Prateek%20Dixit-1E3A5F?style=for-the-badge)](https://github.com/Prateekdixit200)
 [![Powered by](https://img.shields.io/badge/Powered%20by-Google%20Gemini-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white)](https://gemini.google.com/)
 [![Workspace](https://img.shields.io/badge/Google-Sheets%20%7C%20Gmail%20%7C%20Chrome-34A853?style=for-the-badge)](https://workspace.google.com/)
-[![License](https://img.shields.io/badge/Workflow-Free%20to%20Use-blue?style=for-the-badge)](#)
-
-> **📄 Want the printable guide?**  
-> To view or download the complete PDF version, **[click here to open the PDF](YOUR_PDF_LINK_HERE)** *(replace `YOUR_PDF_LINK_HERE` with your Google Drive or GitHub file link)*.
+[![License](https://img.shields.io/badge/Workflow-Free%20to%20Use-blue?style=for-the-badge)](#).
 
 A practical, human-in-the-loop workflow that turns **Google Gemini**, **Chrome Skills**, **Google Sheets**, and **Gmail** into a personal job-search assistant—without hallucinating skills or losing control over what gets submitted.
 
